@@ -1,0 +1,346 @@
+---
+title: "POPS : où en est-on ?"
+# date: "2026-07-03"
+# date-format: "DD/MM/YYYY"
+lang: fr
+format: 
+  revealjs: 
+    width: 1600
+    height: 900
+    # apparence -->
+    center-title-slide: true
+    # center: true
+    title-slide-attributes:
+      data-background-image: img/title.svg
+            #data-background-color: 
+      data-fullscreen: false
+      data-background-size: contain
+      data-background-opacity: "1"
+    incremental: true
+    theme: [default, utils.scss]
+    revealjs-plugins:
+      - ms_utils/plugins/fullscreen
+        #logo: 
+        # footer: 
+    # navigation options -->
+    preview-links: auto
+    link-external-newwindow: true
+    controls: true
+    scrollable: false
+    controls-layout: bottom-right
+    # chalkboard: true # won't work with embed-ressources set to true
+    # embed-resources: true # disable until ready to publish
+    # ----- options pdf ------>
+    slide-number: true
+    show-slide-number: print
+    show-notes: false
+    # toc: true
+    # toc-depth: 1
+    # resources: 
+    #   - fonts/LinBiolinum_R.woff2
+execute: 
+  cache: true
+filters:
+  - timeline
+email-obfuscation: javascript
+---
+
+# Bref rappel
+
+## {data-background-image="img/pops.svg" data-background-size="contain" data-background-position="center"}
+
+## Les POPS
+
+::: {.notes}
+
+Accès diamant : cf. OpenEdition
+
+:::
+
+
+
+- publient des revues et des livres nativement numériques (pas de papier),
+- selon le modèle de l'**accès ouvert diamant** : gratuit pour les lecteurs et sans frais pour les auteurs ;
+- sont ouvertes à toutes les disciplines du périmètre étendu Paris-Saclay (Saclay, Versailles, Evry, MSH...) ;  
+- répondent aux critères de qualité de l'édition scientifique (évaluation par les pairs, transparence, intégrité, accessibilité...) ;
+- sont pilotées par la DIBISO de l'Université de Paris-Saclay.
+
+# Où en sommes-nous ?
+
+##
+
+
+::: {.notes}
+
+- Premières discussions : Claire et Arthur associées. J'arrive en septembre 2025.
+
+- Préfiguration : des discussions qui prennent beaucoup de temps...
+
+:::
+
+<!-- https://emilhvitfeldt.github.io/quarto-timeline/ -->
+
+::: {.timeline .vertical-alt .fragment-slide .tl-label-badge}
+
+::: {.event data-label="2022 - 2024"}
+
+Premières discussions : 
+
+- constitution d'un groupe de travail inter-universités, 
+- cartographie des revues actives sur les différents sites, 
+- réflexions sur le statut juridique des POPS,
+- ...
+
+:::
+
+::: {.event .fragment data-label="2025"} 
+
+Phase de préfiguration : discussions sur l'organigramme, le budget, la répartition des tâches, les outils, les premiers projets... 
+  
+[Élection des membres du Conseil Scientifique.]{.fragment}
+
+:::
+
+::: {.event .fragment data-label="9 décembre 2025"}
+
+Les POPS ont un logo !
+
+
+[![qui ressemble à ça](img/Logo%20POPS_horizontal_RVB.jpg)]{.fragment}
+
+:::
+
+::: {.event .fragment data-label="5 février 2026"}
+
+Première réunion du Comité Scientifique des POPS.
+
+:::
+
+::: {.event .fragment data-label="De février à... juillet ?"}
+
+On teste et on débugge nos outils d'édition...  
+
+::: {.spinner-img .right .fragment}
+
+![](img/ouroboros.jpg)
+
+:::
+
+[... puis on recommence.]{.fragment}
+
+
+:::
+
+::: {.event .fragment data-label="9 juin 2026"}
+
+Première réunion du Comité de pilotage des POPS.
+
+:::
+
+::: {.event .fragment data-label="Septembre - Octobre"}
+
+- on peaufine le graphisme, 
+- on déménage sur les serveurs de Saclay, 
+- on affronte les derniers bugs.
+
+:::
+
+::: {.event .fragment data-label="Novembre"}
+
+Lancement (officiel) des POPS, avec :
+
+- 2 revues et 2 collections de monographies
+
+- environ 4 ETP (dont 0.85 à Versailles) répartis entre 12 collègues 
+
+:::
+
+::: {.event .fragment data-label="2027"}
+
+À paraître :  
+
+
+- un manuel de sociologie,  
+- une revue d'agronomie,  
+- des ouvrages collectifs en musicologie et géopolitique. 
+
+:::
+
+:::
+
+
+# Mais encore ?
+
+::: {.notes}
+
+Quelques aperçus du travail concret. 
+Ou : ce sur quoi je travaille en particulier.
+
+:::
+
+## {.space-md}
+
+- L'un de nos objectifs est d'attirer aux POPS des revues diffusées par les "grands" éditeurs commerciaux.
+
+. . .
+
+(Qui facturent particulièrement cher leurs abonnements et/ou leurs "frais de publication".)
+
+- L'une des conditions pour y parvenir est de proposer - gratuitement - les mêmes services que ces éditeurs.
+
+. . .
+
+(En termes de complétude des métadonnées, de référencement des textes, d'accessibilité, de rapidité du processus d'évaluation, de graphisme, etc.)
+
+
+# Quelques exemples
+
+::: {.notes}
+
+Pour mesurer les attentes des chercheurs, il faut leur demander, mais surtout faire un peu d'espionnage d'industriel auprès des autres éditeurs.
+
+Voici quelques exemples de "design" des publications scientifiques dont les POPS vont s'inspirer.
+
+Extraits d'une présentation au Conseil Scientifique des POPS.
+
+:::
+
+## Revue *Nature*  - métadonnées {data-fullscreen="true" .semi}
+
+::: {.notes}
+
+ça, c'est le bloc "métadonnées" = les informations de base pour identifier et contextualiser un article : titre, auteurs, date, résumé, DOI, numéro et volume...
+
+Et les métriques : le nombre de fois où un article a été vu, téléchargé, cité dans d'autres articles.
+
+:::
+
+![](img/nature_header.png)
+
+## Plateforme CAIRN - métadonnées {data-fullscreen="true" .semi}
+
+::: {.notes}
+
+Même chose pour CAIRN, qui n'est pas un éditeur mais une plateforme de diffusion numérique de textes édités par d'autres.
+
+On voit qu'il se pose aussi des questions de navigation dans le texte et sur la plateforme.
+
+:::
+
+![](img/cairn_header.png)
+
+## Revue *Nature* - corps du texte 
+
+::: {.notes}
+
+Ici, c'est le corps du texte = l'article lui-même.
+
+Questions de typographie (choix des polices...) et d'organisation des informations sur la page, de liens...
+
+Principe de la colonne sur le côté ? Pour situer les références ou les images par rapport au texte et pas à part.
+
+:::
+
+![](img/nature_body.png)
+
+## Plateforme CAIRN - corps du texte
+
+![](img/cairn_body.png)
+
+## Revue *Nature* - Images, figures
+
+::: {.notes}
+
+Même chose pour les images.
+
+Avec plusieurs questions :
+- accès à une version haute définition
+- indiquer la source (créée pour l'article et avec quelles données, sinon récupérées où... ?)
+
+:::
+
+![](img/nature_figure.png)
+
+## Plateforme CAIRN - Images, figures
+
+![](img/cairn_figure.png)
+
+## Vers le futur (1)
+
+::: {.notes}
+
+On voit que c'est un peu toujours pareil : les mêmes informations, les mêmes fonctionnalités, la même conception de l'article scientifique comme du texte + des images.
+
+Sous l'influence de la SO, la forme de l'article est en train d'évoluer : on demande aux chercheurs d'être plus transparents sur leurs données et leur méthodologie, et l'article doit refléter ça.
+
+Par conséquent, des revues sont en train de se lancer pour publier des articles pensés différemment, plus interactifs.
+
+Exemple ici avec un article où on peut afficher du code informatique d'un côté et son résultat sous forme de tableur de l'autre.
+
+:::
+
+. . .
+
+![](img/jhd_body.png)
+
+## Vers le futur (2)
+
+
+::: {.notes}
+
+Autre exemple. Je vous épargne les détails techniques, mais on peut intégrer des petites applications directement dans un article pour faire tourner du code et modifier les paramètres en temps réel.
+
+:::
+
+::: {.r-stack}
+
+![](img/msa_notebook.png){.fragment .current-visible}
+
+![](img/msa_gif.gif){.fragment}
+
+:::
+
+# Préfiguration
+
+## {data-fullscreen="true"}
+
+<div style="width: 100%;"><div style="position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;"><iframe title="Les principes FAIR" frameborder="0" width="1200px" height="675px" style="position: absolute; top: 80px; left: 0; width: 100%; height: 100%;" src="https://ojs.ptl.ovh/index.php/f2/article/view/206" type="text/html" allowscriptaccess="always" allowfullscreen="true" scrolling="yes" allownetworking="all"></iframe> </div> </div>
+
+<!-- pas le temps pour ça
+
+# Et concrètement ?
+
+## L'évaluation
+
+Un chercheur soumet à une revue un article sous la forme d'un fichier Word (.docx).
+
+. . .
+
+Le comité de rédaction (composée de chercheurs) envoie l'article (anonymisé) à des évaluateurs (d'autres chercheurs spécialistes du sujet).
+
+. . .
+
+Des discussions s'ensuivent sur les modifications à apporter à l'article avant de le publier (ou non).
+
+. . .
+
+-> L'auteur renvoie une version "finale" de son article (= un fichier Word et des images à part).
+
+## Le travail d'édition sur le texte
+
+L'article "final" ne peut pas être publié tel quel, il faut s'assurer :  
+- qu'il n'y a aucune erreur d'orthographe, de syntaxe, de typographie...  
+- que son contenu est structuré convenablement (pour être bien interprété par la suite)  
+- que les références bibliographique renvoient à des textes *réels* (et non aux hallucinations d'une IA)  
+
+-> Tout ce travail se fait dans Word.
+
+## Quelques exemples
+
+## {data-background-image="img/manuscrit.svg" data-background-size="contain" data-background-position="right"}
+
+## {data-background-image="img/biblio.svg" data-background-size="contain" data-background-position="right"}
+
+## [etc.]{.absolute left=40% top=45%}
+
+-->

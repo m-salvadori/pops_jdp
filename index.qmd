@@ -47,17 +47,29 @@ email-obfuscation: javascript
 
 # Bref rappel
 
+::: {.notes}
+
+Pour les nouveaux arrivants...
+
+:::
+
 ## {data-background-image="img/pops.svg" data-background-size="contain" data-background-position="center"}
 
 ## Les POPS
 
 ::: {.notes}
 
-Accès diamant : cf. OpenEdition
+Des presses universitaires.
+
+Accès diamant : cf. OpenEdition. Pas d'abonnement.
+
+Toutes les disciplines : lettres, sciences humaines, sciences sociales, sciences de la vie et de la santé, physique, maths, ingénierie, informatique, droit...
+
+Critères : aussi des critères de science ouverte...
+
+DIBISO : l'homologue de la DBIST.
 
 :::
-
-
 
 - publient des revues et des livres nativement numériques (pas de papier),
 - selon le modèle de l'**accès ouvert diamant** : gratuit pour les lecteurs et sans frais pour les auteurs ;
@@ -67,14 +79,28 @@ Accès diamant : cf. OpenEdition
 
 # Où en sommes-nous ?
 
+::: {.notes}
+
+à l'état de projet depuis longtemps déjà, mais on touche au but.
+
+:::
+
 ##
 
 
 ::: {.notes}
 
-- Premières discussions : Claire et Arthur associées. J'arrive en septembre 2025.
+- Depuis longtemps car les premières discussions datent de 2002 : Claire et Arthur associés. 
 
-- Préfiguration : des discussions qui prennent beaucoup de temps...
+Trois petits points : Tout le travail préparatoire, les réunions à rallonge, etc.
+
+- J'arrive en septembre 2025.
+
+- Préfiguration : on rentre dans le vif du sujet... Budget (70 000€ environ), la répartition des tâches (qui fait quoi...), les outils notamment les outils d'édition.
+
+- CS = des chercheurs y siègent qui représentent les disciplines du périmètre.
+
+- test et débug des outils : c'est le gros de mon travail, il faut comprendre pourquoi ça ne marche pas comme prévu, essayer de trouver des solutions... C'est un peu infini parce que les outils évoluent, donc il faut recommencer.
 
 :::
 
@@ -173,8 +199,9 @@ Lancement (officiel) des POPS, avec :
 
 ::: {.notes}
 
-Quelques aperçus du travail concret. 
-Ou : ce sur quoi je travaille en particulier.
+Quelques précisions pour bien comprendre notre rôle là-dedans (ce sont les chercheurs qui écrivent...). 
+
+Services = le fonctionnement de l'édition scientifique concurentielle à l'heure du numérique : avoir des métadonnées complètes, des textes qui ressortent bien dans les requêtes Google voir dans les outils d'IA, sans trop de temps entre le moment où un chercheur soumet un manuscrit et celui de sa publication, etc.
 
 :::
 
@@ -197,17 +224,27 @@ Ou : ce sur quoi je travaille en particulier.
 
 ::: {.notes}
 
-Pour mesurer les attentes des chercheurs, il faut leur demander, mais surtout faire un peu d'espionnage d'industriel auprès des autres éditeurs.
+Pour donner une idée concrète, je prends l'exemple du design des publications qui sera j'espère le plus parlant.
+
+Le design, c'est-à-dire les informations qui figurent sur les pages web des articles et la manière dont elles sont organisées, les interactions, les fonctionnalités...
+
+Pour mesurer les attentes des chercheurs là-dessus, il faut leur demander, mais surtout faire un peu d'espionnage d'industriel auprès des autres éditeurs.
 
 Voici quelques exemples de "design" des publications scientifiques dont les POPS vont s'inspirer.
 
-Extraits d'une présentation au Conseil Scientifique des POPS.
+(Extraits d'un document de travail.)
 
 :::
 
 ## Revue *Nature*  - métadonnées {data-fullscreen="true" .semi}
 
 ::: {.notes}
+
+*Nature*, c'est le prototype de *la* grande revue scientifique à lectorat international. 
+
+ça coûte très cher de s'y abonner, et si un chercheur veut y publier pour que son article soit disponible pour tout le monde (cf. les APC dont parlait Arthur), c'est environ 11 000€ par article.
+
+je ne vais pas revenir sur tous les éléments, c'est juste pour vous donner une idée.
 
 ça, c'est le bloc "métadonnées" = les informations de base pour identifier et contextualiser un article : titre, auteurs, date, résumé, DOI, numéro et volume...
 
@@ -221,9 +258,9 @@ Et les métriques : le nombre de fois où un article a été vu, téléchargé, 
 
 ::: {.notes}
 
-Même chose pour CAIRN, qui n'est pas un éditeur mais une plateforme de diffusion numérique de textes édités par d'autres.
+Même chose pour CAIRN, qui n'est pas un éditeur mais une plateforme de diffusion numérique de textes édités par d'autres (dans le monde francophone, mais surtout français, et surtout en SHS).
 
-On voit qu'il se pose aussi des questions de navigation dans le texte et sur la plateforme.
+On voit que l'approche des questions de navigation est un peu différente : il y a une barre de boutons entre le texte et les métadonnées qui permet d'aller directement à certaines sections du texte.
 
 :::
 
@@ -235,9 +272,9 @@ On voit qu'il se pose aussi des questions de navigation dans le texte et sur la 
 
 Ici, c'est le corps du texte = l'article lui-même.
 
-Questions de typographie (choix des polices...) et d'organisation des informations sur la page, de liens...
+Ce qui nous intéresse, c'est les questions de typographie (choix des polices = on va sans doute en choisir une très similaire...) et d'organisation des informations sur la page, de liens...
 
-Principe de la colonne sur le côté ? Pour situer les références ou les images par rapport au texte et pas à part.
+Je parlais d'interaction tout à l'heure, ici c'est le principe de la colonne sur le côté => Pour afficher les références ou les images dans le contexte du texte et pas à part.
 
 :::
 
@@ -245,11 +282,19 @@ Principe de la colonne sur le côté ? Pour situer les références ou les image
 
 ## Plateforme CAIRN - corps du texte
 
+::: {.notes}
+
+Ici c'est CAIRN, et par rapport à *Nature* il manque certaines fonctionnalités, par exemple on ne peut pas cliquer sur une référence bibliographique courte pour afficher la référence complète...
+
+:::
+
 ![](img/cairn_body.png)
 
 ## Revue *Nature* - Images, figures
 
 ::: {.notes}
+
+**passer cette partie si 6 minutes sont déjà passées**
 
 Même chose pour les images.
 
@@ -269,11 +314,11 @@ Avec plusieurs questions :
 
 ::: {.notes}
 
-On voit que c'est un peu toujours pareil : les mêmes informations, les mêmes fonctionnalités, la même conception de l'article scientifique comme du texte + des images.
+On voit que c'est un peu toujours pareil à peu de choses près : les mêmes informations, les mêmes fonctionnalités, et finalement la même conception de l'article scientifique.
 
 Sous l'influence de la SO, la forme de l'article est en train d'évoluer : on demande aux chercheurs d'être plus transparents sur leurs données et leur méthodologie, et l'article doit refléter ça.
 
-Par conséquent, des revues sont en train de se lancer pour publier des articles pensés différemment, plus interactifs.
+Par conséquent, des revues sont en train de se lancer pour publier des articles pensés différemment, disons structurés autrement et plus interactifs.
 
 Exemple ici avec un article où on peut afficher du code informatique d'un côté et son résultat sous forme de tableur de l'autre.
 
@@ -288,7 +333,9 @@ Exemple ici avec un article où on peut afficher du code informatique d'un côt�
 
 ::: {.notes}
 
-Autre exemple. Je vous épargne les détails techniques, mais on peut intégrer des petites applications directement dans un article pour faire tourner du code et modifier les paramètres en temps réel.
+Autre exemple. 
+
+Je vous épargne les détails techniques, mais l'idée est intégrer directement dans l'article des petites applications pour faire tourner du code et modifier les paramètres d'un calcul ou d'une expériences en temps réel.
 
 :::
 
@@ -303,6 +350,38 @@ Autre exemple. Je vous épargne les détails techniques, mais on peut intégrer 
 # Préfiguration
 
 ## {data-fullscreen="true"}
+
+::: {.notes}
+
+Préciser que c'est aussi une version de travail (mise en page par mes soins, soyez indulgents, un graphiste va faire le vrai travail)
+
+Bloc métadonnées = auteurs, résumé, PDF, navigation dans la revue par mots-clefs, licence...
+
+Mots-clefs (en plusieurs langues)
+
+Corps du texte :  
+
+- principe de la colonne complémentaire avec la table des matières cliquables et la navigation par onglets -> montrer les différents onglets, qui regroupent des infos dispersées ailleurs dans le texte
+
+- interaction texte / colonne : cliquer sur une référence, et sur une note et retour.
+
+- il faut prévoir tous les cas de figure, par ex le petit texte introductif dit chapô, des épigraphes sur 1 ou 2 lignes...
+
+- mais aussi (dérouler le texte) les images (titre, légende, source, texte alternatif...)
+
+- des tableaux avec des couleurs et des équations dedans
+
+- un traitement particulier pour les citations longues
+
+- pour les vers
+
+- les équations mathématiques = on voit qu'il y a encore quelques problèmes à régler
+
+- différents types de listes, du code, des sources avec leur traduction en regard...
+
+- et puis (Mallarmé) des textes qui demandent de respecter précisément la mise en page originale (les écarts entre les vers en l'occurrence ici)
+
+:::
 
 <div style="width: 100%;"><div style="position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;"><iframe title="Les principes FAIR" frameborder="0" width="1200px" height="675px" style="position: absolute; top: 80px; left: 0; width: 100%; height: 100%;" src="https://ojs.ptl.ovh/index.php/f2/article/view/206" type="text/html" allowscriptaccess="always" allowfullscreen="true" scrolling="yes" allownetworking="all"></iframe> </div> </div>
 
